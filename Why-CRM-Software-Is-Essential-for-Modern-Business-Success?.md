@@ -1,8 +1,4 @@
-![BEST CRM SOFTWARE](https://www.canva.com/design/DAGYyWIrw1Q/8eAYi_kRkoG07YLg01MbIA/edit?utm_content=DAGYyWIrw1Q&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
-
-
-
-
+![BEST CRM SOFTWARE](https://www.canva.com/design/DAGYyWIrw1Q/cv8O3ng8GQSKnfAGdDC93w/watch?utm_content=DAGYyWIrw1Q&utm_campaign=designshare&utm_medium=link&utm_source=editor)
 
 
 
